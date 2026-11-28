@@ -1,0 +1,8 @@
+target/
+uploads/
+secrets.properties
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
